@@ -4,7 +4,7 @@ Aplicación web para consultar en tiempo real los precios de **Bitcoin, Ethereum
 
 Proyecto de la materia Programación Web (Teclab), Actividades 1 a 4. Autor: Ramiro Peralta.
 
-**Aplicación publicada:** https://COMPLETAR.vercel.app
+**Aplicación publicada:** https://pulso-abierto-react-azure.vercel.app
 
 ## Tecnologías principales
 
@@ -25,7 +25,7 @@ Proyecto de la materia Programación Web (Teclab), Actividades 1 a 4. Autor: Ram
 ## Instalación
 
 ```bash
-git clone https://github.com/COMPLETAR/pulso-abierto-react.git
+git clone https://github.com/peraltaramiro1905-png/pulso-abierto-react.git
 cd pulso-abierto-react
 npm install
 ```
@@ -80,5 +80,5 @@ vercel.json     redirige todas las rutas a index.html (necesario para recargar /
 - **Pruebas ejecutadas:** `npm run test`: 3 archivos, 11 pruebas aprobadas. `npm run lint` sin errores.
 - **Build generado correctamente:** `npm run build` (`tsc -b && vite build`) sin errores; salida en `dist/`.
 - **Preview comprobado:** `npm run preview`: carga, consulta de precios, navegación listado → detalle → listado, favoritos (también después de recargar) y sin errores bloqueantes en la consola.
-- **Despliegue realizado:** Vercel, conectado al repositorio de GitHub (rama `main`): https://COMPLETAR.vercel.app
+- **Despliegue realizado:** Vercel, conectado al repositorio de GitHub (rama `main`): https://pulso-abierto-react-azure.vercel.app
 - **Fecha de verificación:** 26/11/2026
